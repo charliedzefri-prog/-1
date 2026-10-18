@@ -1,0 +1,21 @@
+# ============================================================
+#  Render Blueprint — поднимает игру одним кликом
+#  Dashboard → New → Blueprint → выбери этот репозиторий
+#  (Render сам найдёт render.yaml, поставит зависимости и запустит npm start)
+# ============================================================
+services:
+  - type: web
+    name: echo-skeletograda
+    runtime: node
+    plan: free
+    region: frankfurt            # Европа — ближе всего к Минску
+    # branch: root               # раскомментируй, если деплоить не с дефолтной ветки
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"

@@ -1,0 +1,32 @@
+{
+  "name": "echo-skeletograda",
+  "version": "1.0.0",
+  "description": "ЭХО СКЕЛЕТОГРАДА — оригинальная карточная дуэль 1 на 1 с онлайн-лобби",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "test": "node test/engine.js",
+    "test:protocol": "node test/protocol.js",
+    "test:ui": "node test/uismoke.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "card-game",
+    "multiplayer",
+    "websocket",
+    "canvas"
+  ],
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/charliedzefri-prog/-1.git"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "ws": "^8.22.0"
+  }
+}
